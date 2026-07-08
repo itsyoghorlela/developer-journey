@@ -3,7 +3,7 @@
 
 Hi! 👋
 
-I'm Thea, a Diploma in Information Technology graduate from Queensland, Australia.
+I'm Thea, a Diploma in Information Technology graduate at Queensland University of Technolgy in Brisbane, Australia.
 
 This repository documents my journey as I build projects and develop my skills to become a software developer.
 
@@ -18,8 +18,8 @@ This repository documents my journey as I build projects and develop my skills t
 
 - Python
 - SQL
-- HTML (Learning)
+- HTML
 - CSS (Learning)
-- JavaScript (Learning)
+- JavaScript 
 
 Stay tuned for more projects!
