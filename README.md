@@ -19,7 +19,7 @@ This repository documents my journey as I build projects and develop my skills t
 - Python
 - SQL
 - HTML
-- CSS (Learning)
+- CSS 
 - JavaScript 
 
 Stay tuned for more projects!
